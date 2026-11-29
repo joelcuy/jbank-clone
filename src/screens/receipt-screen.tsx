@@ -1,4 +1,5 @@
-import { JPayIcon, RewardsIllustration } from '../components/icons';
+import rewardsIllustration from '../assets/rewards-standees.png';
+import { JPayIcon } from '../components/icons';
 import { NavBar } from '../components/nav-bar';
 import { formatAmount, formatPoints } from '../receipt/format';
 import type { ReceiptConfig } from '../receipt/receipt-config';
@@ -43,7 +44,13 @@ export function ReceiptScreen({ config, onBack }: ReceiptScreenProps) {
 
         {config.showRewardsBanner && (
           <aside className="rewards" aria-label="Rewards">
-            <RewardsIllustration />
+            <img
+              className="rewards-illustration"
+              src={rewardsIllustration}
+              alt=""
+              width={58}
+              height={54}
+            />
             <div>
               <p className="rewards-title">Want to earn points?</p>
               <p className="rewards-body">
