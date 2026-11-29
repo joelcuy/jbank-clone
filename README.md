@@ -45,9 +45,9 @@ src/
     receipt-screen.tsx       # page 2: the Details screen
   components/
     form-fields.tsx          # FieldGroup, TextField, SelectField, ToggleField
-    nav-bar.tsx              # green top bar with back arrow and logo
+    nav-bar.tsx              # themed top bar with centered title and back arrow
     phone-frame.tsx          # full screen on mobile, phone outline on desktop
-    icons.tsx                # JBank logo, JPay mark, rewards illustration
+    icons.tsx                # back arrow, JPay mark, rewards illustration
   hooks/
     use-receipt-config.ts    # receipt state + persistence
     use-screen.ts            # hash-based screen switching

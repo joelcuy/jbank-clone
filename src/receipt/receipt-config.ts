@@ -10,11 +10,11 @@ export type RecipientType = (typeof RECIPIENT_TYPES)[number];
 /** Dropdown labels for {@link RECIPIENT_TYPES}. */
 export const RECIPIENT_TYPE_LABELS: Record<RecipientType, string> = {
   transfer: 'Person (Transfer to Wallet)',
-  merchant: 'Merchant (JPay QR)',
+  merchant: 'Merchant (DuitNow QR)',
 };
 
 /** Where the money came from. */
-export const PAYMENT_METHODS = ['JBank Balance', 'JBank Debit Card', 'JCredit'] as const;
+export const PAYMENT_METHODS = ['eWallet Balance', 'Debit Card', 'Credit'] as const;
 export type PaymentMethod = (typeof PAYMENT_METHODS)[number];
 
 /** The transaction's outcome, shown in the Status row. */
@@ -23,10 +23,7 @@ export type TransactionStatus = (typeof TRANSACTION_STATUSES)[number];
 
 /** The merchant's acquiring bank, shown in the Pay Via row (merchant payments only). */
 export const PAY_VIA_OPTIONS = [
-  'JBank Berhad JPay QR',
-  'Harbourline Bank Berhad JPay QR',
-  'Tasik Mutual Bank JPay QR',
-  'Kayu Manis Bank JPay QR',
+  'Malayan Banking Berhad DuitNow QR',
 ] as const;
 export type PayVia = (typeof PAY_VIA_OPTIONS)[number];
 

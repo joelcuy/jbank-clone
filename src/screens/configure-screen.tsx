@@ -160,7 +160,7 @@ export function ConfigureScreen({
               </div>
               {references.jpayRefNo && (
                 <div>
-                  <dt>JPay Ref No.</dt>
+                  <dt>DuitNow Ref No.</dt>
                   <dd>{references.jpayRefNo}</dd>
                 </div>
               )}

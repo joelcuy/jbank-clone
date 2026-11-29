@@ -21,7 +21,7 @@ export function displayName(config: ReceiptConfig): string {
 /** The Payment Details row when the user hasn't overridden it. */
 export function defaultPaymentDetails(config: ReceiptConfig): string {
   const name = displayName(config);
-  return config.recipientType === 'merchant' ? `JPay QR - ${name}` : name;
+  return config.recipientType === 'merchant' ? `DuitNow QR - ${name}` : name;
 }
 
 /** The Details screen's rows, in display order, for either recipient type. */

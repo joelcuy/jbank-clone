@@ -47,7 +47,7 @@ export function ReceiptScreen({ config, onBack }: ReceiptScreenProps) {
             <div>
               <p className="rewards-title">Want to earn points?</p>
               <p className="rewards-body">
-                Ask your merchant for a <strong>JPay QR issued by JBank</strong> to earn points next
+                Ask your merchant for a <strong>DuitNow QR issued by TNG eWallet</strong> to earn points next
                 time.
               </p>
               <button type="button" className="btn btn-outline rewards-cta">

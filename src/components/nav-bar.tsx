@@ -1,4 +1,4 @@
-import { BackArrowIcon, JBankLogo } from './icons';
+import { BackArrowIcon } from './icons';
 
 interface NavBarProps {
   title: string;
@@ -8,7 +8,7 @@ interface NavBarProps {
   onBack?: () => void;
 }
 
-/** The green navigation bar at the top of each screen, with the JBank mark on the right. */
+/** The navigation bar at the top of each screen. */
 export function NavBar({ title, titleId, onBack }: NavBarProps) {
   return (
     <header className="navbar">
@@ -23,9 +23,6 @@ export function NavBar({ title, titleId, onBack }: NavBarProps) {
         <h1 id={titleId} className="navbar-title">
           {title}
         </h1>
-        <span className="navbar-logo">
-          <JBankLogo />
-        </span>
       </div>
     </header>
   );

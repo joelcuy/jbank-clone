@@ -1,6 +1,6 @@
 :root {
-  --brand: #0b7a5c;
-  --brand-strong: #075a44;
+  --brand: #005abe;
+  --brand-strong: #00458f;
   --accent: #f2a516;
   --ink: #1c1c1e;
   --muted: #6e6e73;
@@ -8,10 +8,10 @@
   --line: #dcdce0;
   --hairline: #ececf0;
   --surface: #ffffff;
-  --grouped: #f2f4f3;
+  --grouped: #f2f4f7;
   --banner: #ebebee;
   --pill: #e5e5ea;
-  --desk: #dfe6e3;
+  --desk: #dfe5ec;
   --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue',
     Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -136,12 +136,6 @@ select {
 
 .navbar-back:focus-visible {
   outline: 2px solid #fff;
-}
-
-.navbar-logo {
-  justify-self: end;
-  margin-right: 14px;
-  display: flex;
 }
 
 /* ---------- Details (receipt) ---------- */

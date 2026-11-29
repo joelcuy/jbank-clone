@@ -1,23 +1,6 @@
 /** Brand colours, kept in step with `--brand` and `--accent` in styles.css. */
-const BRAND = '#0b7a5c';
+const BRAND = '#005abe';
 const ACCENT = '#f2a516';
-
-/** The JBank mark: a "J" with an amber dot, on a white tile. */
-export function JBankLogo({ size = 26 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 28 28" role="img" aria-label="JBank">
-      <rect width="28" height="28" rx="8" fill="#fff" />
-      <path
-        d="M16 7.5v9.2a4.3 4.3 0 0 1-8.1 2"
-        fill="none"
-        stroke={BRAND}
-        strokeWidth="3.2"
-        strokeLinecap="round"
-      />
-      <circle cx="20.6" cy="8" r="2.2" fill={ACCENT} />
-    </svg>
-  );
-}
 
 /** The JPay QR mark shown beside a merchant payment's transaction type. */
 export function JPayIcon({ size = 20 }: { size?: number }) {
