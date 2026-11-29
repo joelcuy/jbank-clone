@@ -39,8 +39,8 @@ export interface ReceiptReferences {
 /**
  * The receipt's reference numbers, built from the seeds and the receipt's date.
  *
- * - Transfer: Wallet Ref `JBW<yyyymmdd><16 digits>`, Transaction No. a UUID.
- * - Merchant: Wallet Ref `JBW<yyyymmdd>QR<14 chars>`, Transaction No. and
+ * - Transfer: Wallet Ref `<yyyymmdd><16 digits>`, Transaction No. a UUID.
+ * - Merchant: Wallet Ref `<yyyymmdd>QR<14 chars>`, Transaction No. and
  *   JPay Ref No. `JBT<yyyymmdd>JPQ<12 digits>`.
  */
 export function buildReferences(config: ReceiptConfig): ReceiptReferences {
@@ -50,14 +50,14 @@ export function buildReferences(config: ReceiptConfig): ReceiptReferences {
   if (config.recipientType === 'merchant') {
     const transactionNo = `JBT${date}JPQ${seeds.merchantDigits}`;
     return {
-      walletRef: `JBW${date}QR${seeds.walletQrCode}`,
+      walletRef: `${date}QR${seeds.walletQrCode}`,
       transactionNo,
       jpayRefNo: transactionNo,
     };
   }
 
   return {
-    walletRef: `JBW${date}${seeds.walletDigits}`,
+    walletRef: `${date}${seeds.walletDigits}`,
     transactionNo: seeds.transferUuid,
   };
 }

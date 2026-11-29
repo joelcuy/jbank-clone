@@ -30,8 +30,8 @@ The build uses relative asset paths, so `dist/` works from any sub-path (GitHub 
 
   | Recipient | Wallet Ref                  | Transaction No.             |
   | --------- | --------------------------- | --------------------------- |
-  | Person    | `JBW<yyyymmdd><16 digits>`  | UUID v4                     |
-  | Merchant  | `JBW<yyyymmdd>QR<14 chars>` | `JBT<yyyymmdd>JPQ<12 digits>` (also the JPay Ref No.) |
+  | Person    | `<yyyymmdd><16 digits>`  | UUID v4                     |
+  | Merchant  | `<yyyymmdd>QR<14 chars>` | `JBT<yyyymmdd>JPQ<12 digits>` (also the JPay Ref No.) |
 
 - **Layout.** On a phone it fills the screen. On a wider screen it renders inside a 390 × 844 phone outline.
 
