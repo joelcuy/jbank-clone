@@ -23,6 +23,7 @@ interface ConfigureScreenProps {
 }
 
 const FORM_ID = 'configure-form';
+const SECOND_OPTIONS = Array.from({ length: 60 }, (_, second) => String(second).padStart(2, '0'));
 
 /** Page 1: every editable detail of the receipt, then a Preview button. */
 export function ConfigureScreen({
@@ -35,6 +36,7 @@ export function ConfigureScreen({
 }: ConfigureScreenProps) {
   const isMerchant = config.recipientType === 'merchant';
   const references = buildReferences(config);
+  const seconds = config.dateTime.slice(17, 19) || '00';
 
   return (
     <section className="screen" aria-labelledby="configure-title">
@@ -109,9 +111,11 @@ export function ConfigureScreen({
             <TextField
               label="Date & time"
               type="datetime-local"
-              step="1"
-              value={config.dateTime}
-              onChange={(dateTime) => onChange({ dateTime })}
+              step="60"
+              value={config.dateTime.slice(0, 16)}
+              onChange={(dateTime) =>
+                onChange({ dateTime: dateTime ? `${dateTime.slice(0, 16)}:${seconds}` : '' })
+              }
               trailing={
                 <button
                   type="button"
@@ -120,6 +124,15 @@ export function ConfigureScreen({
                 >
                   Now
                 </button>
+              }
+            />
+            <SelectField
+              label="Seconds"
+              value={seconds}
+              options={SECOND_OPTIONS}
+              disabled={!config.dateTime}
+              onChange={(second) =>
+                onChange({ dateTime: `${config.dateTime.slice(0, 16)}:${second}` })
               }
             />
           </FieldGroup>

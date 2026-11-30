@@ -376,6 +376,10 @@ select {
   border-color: transparent;
 }
 
+.input:disabled {
+  opacity: 0.6;
+}
+
 .input::placeholder {
   color: var(--faint);
 }

@@ -43,6 +43,7 @@ The deprecated `black-translucent` status-bar setting is intentionally omitted, 
 ## How it works
 
 - **Two screens, one state.** `useReceiptConfig` holds the receipt and saves it to `localStorage`, so a reload keeps your edits. `useScreen` keeps the current screen in the URL hash (`#/preview`), so the browser's back button and the in-app back arrow both work.
+- **Exact seconds on phones.** Choose the date, hour and minute in **Date & time**, then choose `00`–`59` in **Seconds**. Changing the date or minute preserves seconds. **Now** sets the whole timestamp, including seconds.
 - **References are generated.** Wallet Ref, Transaction No. and JPay Ref No. are built from random seeds plus the receipt's date. Change the date and the references follow it. **Regenerate** draws new seeds.
 
   | Recipient | Wallet Ref                  | Transaction No.             |

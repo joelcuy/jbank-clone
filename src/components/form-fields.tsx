@@ -68,6 +68,7 @@ interface SelectFieldProps<T extends string> {
   value: T;
   options: readonly T[];
   onChange: (value: T) => void;
+  disabled?: boolean;
   /** Display text per option; defaults to the value itself. */
   optionLabels?: Partial<Record<T, string>>;
 }
@@ -78,6 +79,7 @@ export function SelectField<T extends string>({
   value,
   options,
   onChange,
+  disabled,
   optionLabels,
 }: SelectFieldProps<T>) {
   const id = useId();
@@ -90,6 +92,7 @@ export function SelectField<T extends string>({
         id={id}
         className="input select"
         value={value}
+        disabled={disabled}
         onChange={(event) => {
           const picked = options.find((option) => option === event.target.value);
           if (picked) onChange(picked);
